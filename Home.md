@@ -1,35 +1,35 @@
-1 Executive Summary
-1.1 Mission Statement
+# 1 Executive Summary
+## 1.1 Mission Statement
 Make a fun AR Tower Defense That has its own unique features and gameplay. This game is made for having fun with the variety of the ways you can pass through each level and all the possibilities that players will have with given Items and units and in addition to that players will have a storyline and unlockable levels that will make gaming experience more fun.
-1.2 High Concept
+## # 1.2 High Concept
 Monsters started attacking your home village out of nowhere, and you are a wizard who has been preparing for that day almost all your life and now that time has come, you are going to need to go to deep sleep and protect your village with your astral projection. Put troops and units alongside the path to your shrine, Give them items to improve their stats and skills to protect you and your village more efficiently from the monsters that are crawling out of the portal and corrupting your lands. The more your village sees monsters getting defeated the more they will have faith in you and the more you can protect them and yourself.
 
-1.3 Unique Selling Points
-AR Game from Mobile devices.
-The game is made for people from age 5 and more
-The game requires some space to play and requires lots of movement to keep up with waves of monsters.
-Tower Defense with a mixture of roguelike features such as Items distribution, Strategy thinking, resource management.
+## 1.3 Unique Selling Points
+* AR Game from Mobile devices.
+* The game is made for people from age 5 and more
+* The game requires some space to play and requires lots of movement to keep up with waves of monsters.
+* Tower Defense with a mixture of roguelike features such as Items distribution, Strategy thinking, resource management.
 
-2 Project Parameters
-2.1 Constraints
-Project duration: 28/09/2021 - 19/11/2021 (7 Weeks)
-Beta due: 29/10/21
-Engine: Unity 3D 2020.3.19f1
-Target Platforms:
-AR Core Supported Android Devices API Level 24+
-Primary Programming Language: C#
-Team Size: 2 Total, 2 programmers/artists
-Project Methodology: Agile
-Budget: $0
-Software Supported:
-Unity 3D
-Trello
-Google Docs/Sheets
-Clip Studio
-Paint.net
-Maya 3D
-Microsoft Visual Studio
-Github Desktop
+# 2 Project Parameters
+## 2.1 Constraints
+* Project duration: 28/09/2021 - 19/11/2021 (7 Weeks)
+* Beta due: 29/10/21
+* Engine: Unity 3D 2020.3.19f1
+* Target Platforms:
+* AR Core Supported Android Devices API Level 24+
+* Primary Programming Language: C#
+* Team Size: 2 Total, 2 programmers/artists
+* Project Methodology: Agile
+* Budget: 
+* Software Supported:
+* Unity 3D
+* Trello
+* Google Docs/Sheets
+* Clip Studio
+* Paint.net
+* Maya 3D
+* Microsoft Visual Studio
+* Github Desktop
 2.2 Target Audience
 5+
 Tower Defense lovers
