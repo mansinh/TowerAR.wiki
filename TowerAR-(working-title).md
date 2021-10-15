@@ -1,9 +1,9 @@
 ##### Table of Contents  
-[Headers](#executive summary)  
-[Headers](##mission statement)  
+[Executive Summary](#executive summary)  
+[Mission Statement](##mission statement)  
 
 <a name="executive summary"/>
-# Executive Summary <executive summary>
+# Executive Summary 
 
 <a name="mission statement"/>
 ## Mission Statement
