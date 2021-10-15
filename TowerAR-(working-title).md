@@ -25,6 +25,7 @@ Engine: Unity 3D 2020.3.19f1
 Target Platforms: AR Core Supported Android Devices API Level 24+
 
 Primary Programming Language: C#
+
 Team Size: 2 Total, 2 programmers/artists
 
 Project Methodology: Agile
