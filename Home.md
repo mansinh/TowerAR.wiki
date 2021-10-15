@@ -1,4 +1,4 @@
-# TOWER AR (working title) Design Document
+# Welcome to the TOWER AR (working title) Design Document
 
 By Team Awkward Monkey Puppets 
 * Matthew Bogdanov 
