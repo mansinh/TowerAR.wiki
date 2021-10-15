@@ -14,12 +14,18 @@ Monsters started attacking your home village out of nowhere, and you are a wizar
 ## 2.1 Constraints
 Project duration: 28/09/2021 - 19/11/2021 (7 Weeks)
 Beta due: 29/10/21
+
 Engine: Unity 3D 2020.3.19f1
+
 Target Platforms: AR Core Supported Android Devices API Level 24+
+
 Primary Programming Language: C#
 Team Size: 2 Total, 2 programmers/artists
+
 Project Methodology: Agile
+
 Budget: $0
+
 Software Supported:
 * Unity 3D
 * Trello
