@@ -1,15 +1,19 @@
 ##### Table of Contents  
-[Executive Summary](#executive)  
-   [Mission Statement](##mission)  
+[Executive Summary](#executive_summary)  
+[Mission Statement](##mission_statement)  
+[High Concept](##high_concept)  
 
 
-<a name="executive"/>
+<a name="executive_summary"/>
 
 # Executive Summary 
 
-<a name="mission"/>
+<a name="mission_statement"/>
+
 ## Mission Statement
 Make a fun AR Tower Defense That has its own unique features and gameplay. This game is made for having fun with the variety of the ways you can pass through each level and all the possibilities that players will have with given Items and units and in addition to that players will have a storyline and unlockable levels that will make the gaming experience more fun.
+
+<a name="high_concept"/>
 
 ## High Concept
 Monsters started attacking your home village out of nowhere, and you are a wizard who has been preparing for that day almost all your life and now that time has come, you are going to need to go to deep sleep and protect your village with your astral projection. Put troops and units alongside the path to your shrine, Give them items to improve their stats and skills to protect you and your village more efficiently from the monsters that are crawling out of the portal and corrupting your lands. The more your village sees monsters getting defeated the more they will have faith in you and the more you can protect them and yourself.
