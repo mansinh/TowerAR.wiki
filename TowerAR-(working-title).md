@@ -2,9 +2,8 @@
 [Executive Summary](#executive)  
 [Mission Statement](##mission)  
 
-...snip...  
-<a name="executive"/>
-# Executive Summary 
+
+<a name="executive"/># Executive Summary 
 
 <a name="mission"/>
 ## Mission Statement
