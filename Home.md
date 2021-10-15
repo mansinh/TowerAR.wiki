@@ -1,10 +1,10 @@
 # Welcome to the TOWER AR (working title) Design Document
 
-By Team Awkward Monkey Puppets 
+By Team Awkward Monkey Puppets (2021)
 * Matthew Bogdanov 
 * Manny Kwong)
 
-2021
+
 
 
 # Executive Summary 
