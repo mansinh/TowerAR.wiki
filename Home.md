@@ -11,6 +11,8 @@ Monsters started attacking your home village out of nowhere, and you are a wizar
 * The game requires some space to play and requires lots of movement to keep up with waves of monsters.
 * Tower Defense with a mixture of roguelike features such as Items distribution, Strategy thinking, resource management.
 
+
+
 # Project Parameters
 ## Constraints
 Project duration: 28/09/2021 - 19/11/2021 (7 Weeks)
@@ -43,6 +45,9 @@ Software Supported:
 * Roguelike lovers
 
 The game is kid-friendly and it’s not restricted from allowing adults to play this game too, making it available for a wider range of audiences. This game will be mostly for people that like having their way to play without having any restrictions to the mechanics or features.
+
+
+
 
 # Gameplay Overview
 ## 3.1 Core Tower Defense
@@ -107,5 +112,7 @@ Gain faith to refresh your tower selection and more instant spells to keep defen
 * The game will use augmented reality to bring the game world into the real world as if it was a tabletop game brought to life. The player can place the game world into their environment and adjust for scale and rotation.
 * Actions will be performed at the cursor in the middle of the screen so the player can see what they are doing without their hand in the way like with touch screen controls.
 
-## Wireframes
+
+
+# Wireframes
 
