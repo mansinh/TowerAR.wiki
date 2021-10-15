@@ -1,4 +1,4 @@
-# Executive Summary 
+# Executive Summary (Matthew)
 
 ## Mission Statement
 Make a fun AR Tower Defense That has its own unique features and gameplay. This game is made for having fun with the variety of the ways you can pass through each level and all the possibilities that players will have with given Items and units and in addition to that players will have a storyline and unlockable levels that will make the gaming experience more fun.
@@ -12,8 +12,8 @@ Monsters started attacking your home village out of nowhere, and you are a wizar
 * The game requires some space to play and requires lots of movement to keep up with waves of monsters.
 * Tower Defense with a mixture of roguelike features such as Items distribution, Strategy thinking, resource management.
 
-# Project Parameters
-## Constraints
+# Project Parameters 
+## Constraints (Manny)
 
 Project duration: 28/09/2021 - 19/11/2021 (7 Weeks)
 
@@ -41,7 +41,7 @@ Software Supported:
 * Microsoft Visual Studio
 * Github Desktop
 
-## Target Audience
+## Target Audience (Matthew)
 * 5+
 * Tower Defense lovers
 * Roguelike lovers
