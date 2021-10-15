@@ -5,6 +5,7 @@ By Team Awkward Monkey Puppets (2021)
 * Manny Kwong)
 
 [[https://github.com/mansinh/TowerAR/blob/main/coverpage.png]]
+
 (concept art subject to change)
 
 # Executive Summary 
