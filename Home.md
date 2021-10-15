@@ -1,7 +1,5 @@
-# TOWER AR (working title)                     
-
-# Design Document
-
+# TOWER AR Design Document
+(working title)
 
 Team Awkward Monkey Puppets (Matthew Bogdanov & Manny Kwong)
 
