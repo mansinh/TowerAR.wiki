@@ -1,4 +1,4 @@
-## 3.1 Core Tower Defense
+##Core Tower Defense
 Gain faith to refresh your tower selection and more instant spells to keep defending your village.
 
 ## Towers
