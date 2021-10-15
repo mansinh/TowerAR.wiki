@@ -15,7 +15,9 @@ Monsters started attacking your home village out of nowhere, and you are a wizar
 
 # Project Parameters
 ## Constraints
+
 Project duration: 28/09/2021 - 19/11/2021 (7 Weeks)
+
 Beta due: 29/10/21
 
 Engine: Unity 3D 2020.3.19f1
