@@ -1,7 +1,9 @@
 # TOWER AR Design Document
 (working title)
 
-Team Awkward Monkey Puppets (Matthew Bogdanov & Manny Kwong)
+Team Awkward Monkey Puppets 
+* Matthew Bogdanov 
+* Manny Kwong)
 
 2021
 
