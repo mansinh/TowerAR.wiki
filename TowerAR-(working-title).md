@@ -1,19 +1,14 @@
 ##### Table of Contents  
 [Executive Summary](#executive_summary)  
-[Mission Statement](##mission_statement)  
-[High Concept](##high_concept)  
-
+[Project Parameters](#project_parameters)  
+[Gameplay Overview](#gameplay_overview)  
 
 <a name="executive_summary"/>
 
 # Executive Summary 
 
-<a name="mission_statement"/>
-
 ## Mission Statement
 Make a fun AR Tower Defense That has its own unique features and gameplay. This game is made for having fun with the variety of the ways you can pass through each level and all the possibilities that players will have with given Items and units and in addition to that players will have a storyline and unlockable levels that will make the gaming experience more fun.
-
-<a name="high_concept"/>
 
 ## High Concept
 Monsters started attacking your home village out of nowhere, and you are a wizard who has been preparing for that day almost all your life and now that time has come, you are going to need to go to deep sleep and protect your village with your astral projection. Put troops and units alongside the path to your shrine, Give them items to improve their stats and skills to protect you and your village more efficiently from the monsters that are crawling out of the portal and corrupting your lands. The more your village sees monsters getting defeated the more they will have faith in you and the more you can protect them and yourself.
@@ -24,7 +19,7 @@ Monsters started attacking your home village out of nowhere, and you are a wizar
 * The game requires some space to play and requires lots of movement to keep up with waves of monsters.
 * Tower Defense with a mixture of roguelike features such as Items distribution, Strategy thinking, resource management.
 
-
+<a name="project_parameters"/>
 
 # Project Parameters
 ## Constraints
@@ -63,7 +58,7 @@ Software Supported:
 The game is kid-friendly and it’s not restricted from allowing adults to play this game too, making it available for a wider range of audiences. This game will be mostly for people that like having their way to play without having any restrictions to the mechanics or features.
 
 
-
+<a name="gameplay_overview"/>
 
 # Gameplay Overview
 ## 3.1 Core Tower Defense
