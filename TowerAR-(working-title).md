@@ -1,7 +1,7 @@
 ##### Table of Contents  
 [Executive Summary](#executive summary)  
 [Mission Statement](##mission statement)  
-
+...snip...  
 <a name="executive summary"/>
 # Executive Summary 
 
