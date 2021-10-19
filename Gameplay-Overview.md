@@ -14,7 +14,7 @@ Gain faith to refresh your tower selection and more instant spells to keep defen
 * Slowing down the enemy: slows down the enemy by 7% of its original movement speed (smart stacking) for 3 seconds (no stacking). 
 * (rare) Poisoning the enemy: slows down the enemy by 5% (smart stacking) and inflicts 5 Damage per second (normal stacking) for 3 seconds (no stacking). The effect is stackable and the duration is independent of each shot.
 * Stun: gives the ability to stun enemies with a chance of 15% (smart stacking) and inflicting additional 7 damage (normal stacking) and stunning the enemy for 0.7 seconds (no stacking).
-* Smart stacking: (1 - 1 ( 1 + Percent * amount of items ))
+* Smart stacking: (1 - ( 1 / (0.15 * n + 1)))*100%
 
 ## Enemies (Matthew)
 * Base enemies: weak and rapidly producing enemy type.
